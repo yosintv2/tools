@@ -6,8 +6,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48824"
     },
-    "modified": "2026-12-06T20:19:49",
-    "modified_gmt": "2026-12-06T14:34:49",
+    "modified": "2026-12-06T23:36:24",
+    "modified_gmt": "2026-12-06T17:51:24",
     "slug": "bp-eye-foundation-kathmandu-full-time-counter-teller",
     "status": "publish",
     "type": "job_listing",
@@ -151,8 +151,7 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
-      30,
-      14
+      41
     ],
     "job-types": [
       2
@@ -490,8 +489,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48804"
     },
-    "modified": "2026-12-06T18:44:28",
-    "modified_gmt": "2026-12-06T12:59:28",
+    "modified": "2026-12-06T23:33:34",
+    "modified_gmt": "2026-12-06T17:48:34",
     "slug": "litmus-industries-limited-parasi-full-time-manager-sr-manager",
     "status": "publish",
     "type": "job_listing",
@@ -641,7 +640,8 @@
       2
     ],
     "job_listing_qualification": [
-      358
+      358,
+      359
     ],
     "job_listing_tag": [
       207
@@ -654,6 +654,7 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-bachelors-degree",
+      "job_listing_qualification-masters-degree",
       "job_listing_tag-parasi",
       "job-type-full-time"
     ],
@@ -733,8 +734,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48802"
     },
-    "modified": "2026-12-06T18:33:38",
-    "modified_gmt": "2026-12-06T12:48:38",
+    "modified": "2026-12-06T23:32:32",
+    "modified_gmt": "2026-12-06T17:47:32",
     "slug": "learning-wellbeing-officer",
     "status": "publish",
     "type": "job_listing",
@@ -880,7 +881,9 @@
     "job-categories": [
       9
     ],
-    "job-types": [],
+    "job-types": [
+      2
+    ],
     "job_listing_qualification": [
       358
     ],
@@ -895,7 +898,8 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-bachelors-degree",
-      "job_listing_tag-kathmandu"
+      "job_listing_tag-kathmandu",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
@@ -973,8 +977,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48778"
     },
-    "modified": "2026-12-06T16:29:33",
-    "modified_gmt": "2026-12-06T10:44:33",
+    "modified": "2026-12-06T23:31:37",
+    "modified_gmt": "2026-12-06T17:46:37",
     "slug": "computer-operator-office-helper",
     "status": "publish",
     "type": "job_listing",
@@ -1121,8 +1125,13 @@
       15,
       28
     ],
-    "job-types": [],
-    "job_listing_qualification": [],
+    "job-types": [
+      2
+    ],
+    "job_listing_qualification": [
+      366,
+      357
+    ],
     "job_listing_tag": [
       97
     ],
@@ -1133,7 +1142,10 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_tag-parsa"
+      "job_listing_qualification-under-see-literate",
+      "job_listing_qualification-10plus2",
+      "job_listing_tag-parsa",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
@@ -1211,8 +1223,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48773"
     },
-    "modified": "2026-12-06T16:18:07",
-    "modified_gmt": "2026-12-06T10:33:07",
+    "modified": "2026-12-06T23:30:39",
+    "modified_gmt": "2026-12-06T17:45:39",
     "slug": "scott-wilson-nepal-kathmandu-full-time-business-development-associate-2",
     "status": "publish",
     "type": "job_listing",
@@ -1361,9 +1373,7 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [
-      358
-    ],
+    "job_listing_qualification": [],
     "job_listing_tag": [
       79
     ],
@@ -1374,7 +1384,6 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_qualification-bachelors-degree",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
     ],
@@ -1454,8 +1463,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48764"
     },
-    "modified": "2026-12-06T14:52:30",
-    "modified_gmt": "2026-12-06T09:07:30",
+    "modified": "2026-12-06T23:25:10",
+    "modified_gmt": "2026-12-06T17:40:10",
     "slug": "unique-medical-college-teaching-hospital-pvt-ltd-saptari-full-time-lab-technician-cmlt",
     "status": "publish",
     "type": "job_listing",
@@ -1604,7 +1613,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      362
+    ],
     "job_listing_tag": [
       108
     ],
@@ -1615,6 +1626,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-cma-anm-ha-lab",
       "job_listing_tag-saptari",
       "job-type-full-time"
     ],
@@ -1694,8 +1706,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48747"
     },
-    "modified": "2026-12-06T13:07:41",
-    "modified_gmt": "2026-12-06T07:22:41",
+    "modified": "2026-12-06T23:24:33",
+    "modified_gmt": "2026-12-06T17:39:33",
     "slug": "action-for-nepal-khotang-full-time-social-mobilizer",
     "status": "publish",
     "type": "job_listing",
@@ -1844,7 +1856,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      362
+    ],
     "job_listing_tag": [
       80
     ],
@@ -1855,6 +1869,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-cma-anm-ha-lab",
       "job_listing_tag-khotang",
       "job-type-full-time"
     ],
@@ -1934,8 +1949,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48732"
     },
-    "modified": "2026-12-06T12:04:23",
-    "modified_gmt": "2026-12-06T06:19:23",
+    "modified": "2026-12-06T23:23:47",
+    "modified_gmt": "2026-12-06T17:38:47",
     "slug": "public-health-officer-surveyor-amin-assistant-computer-operator",
     "status": "publish",
     "type": "job_listing",
@@ -2079,11 +2094,15 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
-      27,
-      14
+      15
     ],
-    "job-types": [],
-    "job_listing_qualification": [],
+    "job-types": [
+      2
+    ],
+    "job_listing_qualification": [
+      358,
+      360
+    ],
     "job_listing_tag": [
       93
     ],
@@ -2094,7 +2113,10 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_tag-okhaldhunga"
+      "job_listing_qualification-bachelors-degree",
+      "job_listing_qualification-tslc-diploma",
+      "job_listing_tag-okhaldhunga",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
@@ -2172,8 +2194,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48727"
     },
-    "modified": "2026-12-06T11:02:30",
-    "modified_gmt": "2026-12-06T05:17:30",
+    "modified": "2026-12-06T23:21:03",
+    "modified_gmt": "2026-12-06T17:36:03",
     "slug": "public-health-officer-vaidya-auxiliary-health-worker-ahw-veterinary-technician-school-support-staff",
     "status": "publish",
     "type": "job_listing",
@@ -2318,11 +2340,16 @@
     },
     "job-categories": [
       30,
+      15,
       14
     ],
-    "job-types": [],
+    "job-types": [
+      2
+    ],
     "job_listing_qualification": [
-      358
+      358,
+      357,
+      360
     ],
     "job_listing_tag": [
       59
@@ -2335,7 +2362,10 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-bachelors-degree",
-      "job_listing_tag-bara"
+      "job_listing_qualification-10plus2",
+      "job_listing_qualification-tslc-diploma",
+      "job_listing_tag-bara",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
@@ -2656,8 +2686,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48698"
     },
-    "modified": "2026-12-06T07:54:51",
-    "modified_gmt": "2026-12-06T02:09:51",
+    "modified": "2026-12-06T23:17:11",
+    "modified_gmt": "2026-12-06T17:32:11",
     "slug": "hotel-crowne-imperial-kathmandu-full-time-front-office-associate-housekeeping-associate-fb-service-associate-kst-supervisor",
     "status": "publish",
     "type": "job_listing",
@@ -2806,7 +2836,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      358
+    ],
     "job_listing_tag": [
       79
     ],
@@ -2817,6 +2849,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
     ],
@@ -2896,8 +2929,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=48695"
     },
-    "modified": "2026-12-06T07:38:19",
-    "modified_gmt": "2026-12-06T01:53:19",
+    "modified": "2026-12-06T23:15:14",
+    "modified_gmt": "2026-12-06T17:30:14",
     "slug": "radiographer-staff-nurse",
     "status": "publish",
     "type": "job_listing",
@@ -3041,11 +3074,15 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
+      15,
       14
     ],
-    "job-types": [],
+    "job-types": [
+      2
+    ],
     "job_listing_qualification": [
-      362
+      362,
+      360
     ],
     "job_listing_tag": [
       76
@@ -3058,7 +3095,9 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-cma-anm-ha-lab",
-      "job_listing_tag-kailali"
+      "job_listing_qualification-tslc-diploma",
+      "job_listing_tag-kailali",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
