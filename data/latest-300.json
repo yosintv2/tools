@@ -6,8 +6,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50482"
     },
-    "modified": "2026-12-16T21:35:44",
-    "modified_gmt": "2026-12-16T15:50:44",
+    "modified": "2026-12-17T02:15:45",
+    "modified_gmt": "2026-12-16T20:30:45",
     "slug": "driver-9",
     "status": "publish",
     "type": "job_listing",
@@ -157,7 +157,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      357
+    ],
     "job_listing_tag": [
       79
     ],
@@ -168,6 +170,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-10plus2",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
     ],
@@ -247,8 +250,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50476"
     },
-    "modified": "2026-12-16T21:18:41",
-    "modified_gmt": "2026-12-16T15:33:41",
+    "modified": "2026-12-17T02:14:39",
+    "modified_gmt": "2026-12-16T20:29:39",
     "slug": "japan-nepal-health-tuberculosis-research-association-morang-full-time-community-led-monitoring-leader",
     "status": "publish",
     "type": "job_listing",
@@ -398,7 +401,8 @@
       2
     ],
     "job_listing_qualification": [
-      356
+      356,
+      357
     ],
     "job_listing_tag": [
       89
@@ -411,6 +415,7 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-see-slc",
+      "job_listing_qualification-10plus2",
       "job_listing_tag-morang",
       "job-type-full-time"
     ],
@@ -731,10 +736,10 @@
     "date": "2026-12-16T20:37:54",
     "date_gmt": "2026-12-16T14:52:54",
     "guid": {
-      "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=50471"
+      "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50471"
     },
-    "modified": "2026-12-16T20:37:54",
-    "modified_gmt": "2026-12-16T14:52:54",
+    "modified": "2026-12-17T02:13:23",
+    "modified_gmt": "2026-12-16T20:28:23",
     "slug": "business-development-executive",
     "status": "publish",
     "type": "job_listing",
@@ -766,13 +771,13 @@
       "ast-featured-img": "",
       "footer-sml-layout": "",
       "ast-disable-related-posts": "",
-      "theme-transparent-header-meta": "",
+      "theme-transparent-header-meta": "default",
       "adv-header-id-meta": "",
       "stick-header-meta": "",
       "header-above-stick-meta": "",
       "header-main-stick-meta": "",
       "header-below-stick-meta": "",
-      "astra-migrate-meta-layouts": "default",
+      "astra-migrate-meta-layouts": "set",
       "ast-page-background-enabled": "default",
       "ast-page-background-meta": {
         "desktop": {
@@ -880,8 +885,12 @@
     "job-categories": [
       19
     ],
-    "job-types": [],
-    "job_listing_qualification": [],
+    "job-types": [
+      2
+    ],
+    "job_listing_qualification": [
+      357
+    ],
     "job_listing_tag": [
       121
     ],
@@ -892,7 +901,9 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_tag-pokhara"
+      "job_listing_qualification-10plus2",
+      "job_listing_tag-pokhara",
+      "job-type-full-time"
     ],
     "_links": {
       "self": [
@@ -970,8 +981,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50465"
     },
-    "modified": "2026-12-16T20:16:30",
-    "modified_gmt": "2026-12-16T14:31:30",
+    "modified": "2026-12-17T02:12:14",
+    "modified_gmt": "2026-12-16T20:27:14",
     "slug": "medical-officer-staff-nurse-auxiliary-health-worker-ahw-auxiliary-nurse-midwife-anm-office-helper-sweeper",
     "status": "publish",
     "type": "job_listing",
@@ -1115,6 +1126,7 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
+      15,
       14
     ],
     "job-types": [
@@ -1122,7 +1134,8 @@
     ],
     "job_listing_qualification": [
       361,
-      362
+      362,
+      366
     ],
     "job_listing_tag": [
       70
@@ -1136,6 +1149,7 @@
       "hentry",
       "job_listing_qualification-mbbs-bds-md",
       "job_listing_qualification-cma-anm-ha-lab",
+      "job_listing_qualification-under-see-literate",
       "job_listing_tag-gulmi",
       "job-type-full-time"
     ],
@@ -1213,10 +1227,10 @@
     "date": "2026-12-16T19:08:58",
     "date_gmt": "2026-12-16T13:23:58",
     "guid": {
-      "rendered": "https://merorojgari.com/?post_type=job_listing&#038;p=50458"
+      "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50458"
     },
-    "modified": "2026-12-16T19:08:58",
-    "modified_gmt": "2026-12-16T13:23:58",
+    "modified": "2026-12-17T02:11:05",
+    "modified_gmt": "2026-12-16T20:26:05",
     "slug": "monitoring-evaluation-accountability-and-learning-meal-cum-communications-officer",
     "status": "publish",
     "type": "job_listing",
@@ -1248,13 +1262,13 @@
       "ast-featured-img": "",
       "footer-sml-layout": "",
       "ast-disable-related-posts": "",
-      "theme-transparent-header-meta": "",
+      "theme-transparent-header-meta": "default",
       "adv-header-id-meta": "",
       "stick-header-meta": "",
       "header-above-stick-meta": "",
       "header-main-stick-meta": "",
       "header-below-stick-meta": "",
-      "astra-migrate-meta-layouts": "default",
+      "astra-migrate-meta-layouts": "set",
       "ast-page-background-enabled": "default",
       "ast-page-background-meta": {
         "desktop": {
@@ -1365,7 +1379,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      358
+    ],
     "job_listing_tag": [
       79
     ],
@@ -1376,6 +1392,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
     ],
@@ -2914,8 +2931,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50425"
     },
-    "modified": "2026-12-16T17:22:43",
-    "modified_gmt": "2026-12-16T11:37:43",
+    "modified": "2026-12-17T02:08:14",
+    "modified_gmt": "2026-12-16T20:23:14",
     "slug": "youth-alliance-for-environment-yae-nuwakot-full-time-social-mobilizer",
     "status": "publish",
     "type": "job_listing",
@@ -3065,7 +3082,8 @@
       2
     ],
     "job_listing_qualification": [
-      357
+      357,
+      360
     ],
     "job_listing_tag": [
       354
@@ -3078,6 +3096,7 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-10plus2",
+      "job_listing_qualification-tslc-diploma",
       "job_listing_tag-nuwako",
       "job-type-full-time"
     ],
@@ -3404,8 +3423,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50418"
     },
-    "modified": "2026-12-16T16:21:27",
-    "modified_gmt": "2026-12-16T10:36:27",
+    "modified": "2026-12-17T02:05:51",
+    "modified_gmt": "2026-12-16T20:20:51",
     "slug": "social-mobiliser",
     "status": "publish",
     "type": "job_listing",
@@ -3554,7 +3573,9 @@
     "job-types": [
       2
     ],
-    "job_listing_qualification": [],
+    "job_listing_qualification": [
+      356
+    ],
     "job_listing_tag": [
       155
     ],
@@ -3565,6 +3586,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
+      "job_listing_qualification-see-slc",
       "job_listing_tag-kalikot",
       "job-type-full-time"
     ],
@@ -4370,8 +4392,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50382"
     },
-    "modified": "2026-12-16T11:04:58",
-    "modified_gmt": "2026-12-16T05:19:58",
+    "modified": "2026-12-17T02:03:22",
+    "modified_gmt": "2026-12-16T20:18:22",
     "slug": "medical-officer-bio-medical-technician-it-assistant",
     "status": "publish",
     "type": "job_listing",
@@ -4514,12 +4536,15 @@
       "_job_salary_currency": "",
       "_job_salary_unit": ""
     },
-    "job-categories": [],
+    "job-categories": [
+      14
+    ],
     "job-types": [
       2
     ],
     "job_listing_qualification": [
-      368
+      361,
+      360
     ],
     "job_listing_tag": [
       81
@@ -4531,7 +4556,8 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_qualification-medical-b-pharma-bn-b-sc-nursing",
+      "job_listing_qualification-mbbs-bds-md",
+      "job_listing_qualification-tslc-diploma",
       "job_listing_tag-lalitpur",
       "job-type-full-time"
     ],
@@ -4854,8 +4880,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50374"
     },
-    "modified": "2026-12-16T10:37:07",
-    "modified_gmt": "2026-12-16T04:52:07",
+    "modified": "2026-12-17T01:59:57",
+    "modified_gmt": "2026-12-16T20:14:57",
     "slug": "consultant-radiologist-consultant-anesthesiologist-lab-technician-dental-hygienist-health-assistant-staff-nurse-pharmacy-assistant-radiographer-technician-auxiliary-nurse-midwife-anm",
     "status": "publish",
     "type": "job_listing",
@@ -4999,6 +5025,7 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
+      15,
       14
     ],
     "job-types": [
@@ -5097,8 +5124,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50353"
     },
-    "modified": "2026-12-16T09:41:23",
-    "modified_gmt": "2026-12-16T03:56:23",
+    "modified": "2026-12-17T01:58:25",
+    "modified_gmt": "2026-12-16T20:13:25",
     "slug": "manang-marsyangdi-hydropower-project-kathmandu-manang-full-time-survey-engineering-post-electrical-engineering-post-file-management-post-engineering-cost-management-post-metal-structure-engineer",
     "status": "publish",
     "type": "job_listing",
@@ -5242,14 +5269,15 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
-      27,
-      28
+      27
     ],
     "job-types": [
       2
     ],
     "job_listing_qualification": [
-      363
+      363,
+      358,
+      360
     ],
     "job_listing_tag": [
       79,
@@ -5263,6 +5291,8 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-be-b-arch-me",
+      "job_listing_qualification-bachelors-degree",
+      "job_listing_qualification-tslc-diploma",
       "job_listing_tag-kathmandu",
       "job_listing_tag-manang",
       "job-type-full-time"
@@ -5829,8 +5859,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50344"
     },
-    "modified": "2026-12-16T08:49:27",
-    "modified_gmt": "2026-12-16T03:04:27",
+    "modified": "2026-12-17T01:53:31",
+    "modified_gmt": "2026-12-16T20:08:31",
     "slug": "ticketing-officer",
     "status": "publish",
     "type": "job_listing",
@@ -5974,6 +6004,7 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
+      24,
       19
     ],
     "job-types": [
@@ -6560,8 +6591,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50341"
     },
-    "modified": "2026-12-16T08:48:47",
-    "modified_gmt": "2026-12-16T03:03:47",
+    "modified": "2026-12-17T01:49:56",
+    "modified_gmt": "2026-12-16T20:04:56",
     "slug": "data-qa-engineer",
     "status": "publish",
     "type": "job_listing",
@@ -6711,7 +6742,8 @@
       2
     ],
     "job_listing_qualification": [
-      364
+      364,
+      358
     ],
     "job_listing_tag": [
       81
@@ -6724,6 +6756,7 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-bca-bit-bsc-csit",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_tag-lalitpur",
       "job-type-full-time"
     ],
@@ -6803,8 +6836,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50340"
     },
-    "modified": "2026-12-16T08:48:38",
-    "modified_gmt": "2026-12-16T03:03:38",
+    "modified": "2026-12-17T01:48:42",
+    "modified_gmt": "2026-12-16T20:03:42",
     "slug": "vp-of-products",
     "status": "publish",
     "type": "job_listing",
@@ -6955,7 +6988,9 @@
     ],
     "job_listing_qualification": [
       359,
-      364
+      358,
+      364,
+      363
     ],
     "job_listing_tag": [
       81
@@ -6968,7 +7003,9 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-masters-degree",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_qualification-bca-bit-bsc-csit",
+      "job_listing_qualification-be-b-arch-me",
       "job_listing_tag-lalitpur",
       "job-type-full-time"
     ],
@@ -7288,8 +7325,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50330"
     },
-    "modified": "2026-12-16T08:47:27",
-    "modified_gmt": "2026-12-16T03:02:27",
+    "modified": "2026-12-17T01:36:06",
+    "modified_gmt": "2026-12-16T19:51:06",
     "slug": "disaster-risk-reduction-management-and-early-warning-system-analyst",
     "status": "publish",
     "type": "job_listing",
@@ -7439,7 +7476,8 @@
       2
     ],
     "job_listing_qualification": [
-      359
+      359,
+      358
     ],
     "job_listing_tag": [
       79
@@ -7452,6 +7490,7 @@
       "has-post-thumbnail",
       "hentry",
       "job_listing_qualification-masters-degree",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
     ],
@@ -7531,8 +7570,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50329"
     },
-    "modified": "2026-12-16T08:48:17",
-    "modified_gmt": "2026-12-16T03:03:17",
+    "modified": "2026-12-17T01:30:47",
+    "modified_gmt": "2026-12-16T19:45:47",
     "slug": "noc-engineer-enterprise",
     "status": "publish",
     "type": "job_listing",
@@ -7682,8 +7721,8 @@
       2
     ],
     "job_listing_qualification": [
-      358,
       364,
+      358,
       363
     ],
     "job_listing_tag": [
@@ -7696,8 +7735,8 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_qualification-bachelors-degree",
       "job_listing_qualification-bca-bit-bsc-csit",
+      "job_listing_qualification-bachelors-degree",
       "job_listing_qualification-be-b-arch-me",
       "job_listing_tag-kathmandu",
       "job-type-full-time"
@@ -8023,8 +8062,8 @@
     "guid": {
       "rendered": "https://merorojgari.com/?post_type=job_listing&#38;p=50325"
     },
-    "modified": "2026-12-16T06:19:49",
-    "modified_gmt": "2026-12-16T00:34:49",
+    "modified": "2026-12-17T01:27:37",
+    "modified_gmt": "2026-12-16T19:42:37",
     "slug": "enterprise-development-facilitator-3",
     "status": "publish",
     "type": "job_listing",
@@ -8168,13 +8207,13 @@
       "_job_salary_unit": ""
     },
     "job-categories": [
-      14
+      15
     ],
     "job-types": [
       2
     ],
     "job_listing_qualification": [
-      368
+      360
     ],
     "job_listing_tag": [
       101
@@ -8186,7 +8225,7 @@
       "status-publish",
       "has-post-thumbnail",
       "hentry",
-      "job_listing_qualification-medical-b-pharma-bn-b-sc-nursing",
+      "job_listing_qualification-tslc-diploma",
       "job_listing_tag-rautahat",
       "job-type-full-time"
     ],
@@ -47506,12 +47545,6 @@
         {
           "embeddable": true,
           "href": "https://merorojgari.com/wp-json/wp/v2/users/2538"
-        }
-      ],
-      "wp:featuredmedia": [
-        {
-          "embeddable": true,
-          "href": "https://merorojgari.com/wp-json/wp/v2/media/32200"
         }
       ],
       "wp:attachment": [
